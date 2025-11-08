@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SE190573 - Login Page </title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<form action="/login" method="post">
+    <p>Email: <input type="text" name="email" required></p><br>
+    <p>Password: <input type="password" name="password" required></p><br>
+    <button type="submit">Login</button>
+</form>
+<p th:if="${error}" style="color:red">
+    <span th:text="${error}"></span>
+</p>
+</body>
+</html>
